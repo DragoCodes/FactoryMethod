@@ -53,34 +53,6 @@ FactoryMethod/
 ## 🏗️ UML Class Diagram
 ![UML Class Diagram](UMLdiagram.png)
 ---
-## 🚀 How to Use
-
-To use the factories, you simply instantiate the factory for the shape you want and call the CreateShape() method.
-
-```csharp
-using ShapeFactory.Factories;
-using ShapeFactory.Interfaces;
-using System;
-
-public class Program
-{
-    public static void Main(string[] args)
-    {
-        // 1. Choose a factory and provide the required parameters.
-        var rectangleFactory = new RectangleFactory(10, 5);
-
-        // 2. Use the factory to create the shape object. The client only needs to know about IShape.
-        IShape myRectangle = rectangleFactory.CreateShape();
-
-        // 3. Use the created shape.
-        Console.WriteLine(myRectangle.GetDescription());
-        // Output: Rectangle with width 10.00, height 5.00, area 50.00, perimeter 30.00
-
-        // You can also use the template method from the base factory
-        string description = rectangleFactory.CreateAndDescribe();
-        Console.WriteLine(description);
-    }
-}
 ✅ Running the Tests
 Open the FactoryMethodDemo.sln solution file in Visual Studio.
 
